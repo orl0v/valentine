@@ -570,7 +570,7 @@ function PlanPage({ onBackToQuestion, onGoPhoto }) {
               {[
                 { t: "13:30", d: "Arbeit fertig", e: "🫶" },
                 { t: "14:30", d: "Spaziergang", e: "🚶" },
-                { t: "14:30", d: "Überraschung", e: "💗" },
+                { t: "15:30", d: "Überraschung", e: "💗" },
                 { t: "19:00", d: "Essen gehen", e: "🍝" },
               ].map((x) => (
                 <div key={`${x.t}-${x.d}`} className="rounded-[2rem] bg-rose-50/70 p-7 shadow-sm">
